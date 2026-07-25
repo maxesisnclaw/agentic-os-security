@@ -105,7 +105,14 @@ capture.** Which means the security architecture for that pipeline is not
 an optional hardening exercise — it is the load-bearing part of the
 system. The remainder of this repository treats it as such.
 
-## 5. Where the reference design is still useful
+## 5. Is this a utopia?
+
+No — but the full argument deserves its own document. The mechanism has
+precedent inside and outside Android, the dev work is small and
+closed-source compatible, conformance is machine-certifiable, and the
+incentive structure has already succeeded once at web scale. See
+[adoption.md](adoption.md). What the reference design is still useful for,
+regardless of adoption:
 
 - As a **target for personal-scope systems**: for accounts and data the
   agent owner controls, structured providers (calendar, mail, files,

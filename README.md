@@ -31,6 +31,7 @@ This repository studies both halves of that observation:
 | Path | Topic |
 |---|---|
 | [docs/architecture.md](docs/architecture.md) | The Page Intent Protocol: every app page as an addressable capability; prior art; the incentive analysis that keeps cooperative depth from shipping |
+| [docs/adoption.md](docs/adoption.md) | Why this is not a utopia: precedent (ContentProvider, Health Connect, schema.org), a tiered closed-source adoption path, automated PIP-CTS certification, and the distribution deal |
 | [docs/threat-model.md](docs/threat-model.md) | Ambient capture as an injection surface: attacker model, injection taxonomy (notification, batch-forward, visual/OCR, reflected), impact classes |
 | [docs/capability-model.md](docs/capability-model.md) | Policy enforcement below the LLM: provenance and tainting, read/act asymmetry, deny-by-default zones, tool-layer policy engine, memory hygiene, audit |
 | [docs/attestation.md](docs/attestation.md) | Attestation-gated autonomy: binding tool grants to hardware-verified boot state |
